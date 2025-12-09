@@ -1,0 +1,210 @@
+.client-reviews-container {
+    display: flex;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    gap: 4rem;
+    background: transparent;
+    color: #000;
+    min-height: 100vh;
+    padding: 2rem;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+    box-sizing: border-box;
+}
+
+.left-column {
+    flex: 1;
+    position: relative;
+    min-height: 500px;
+    overflow: hidden;
+}
+
+.right-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 2rem;
+    border-left: 1px solid #eee;
+}
+
+.section-title {
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin-bottom: 1.5rem;
+    color: #666;
+}
+
+.main-title {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 2.8rem;
+    font-weight: 300;
+    line-height: 1.2;
+    margin-bottom: 2.5rem;
+    position: relative;
+    max-width: 80%;
+}
+
+.description {
+    font-size: 1.1rem;
+    line-height: 1;
+    color: #444;
+    margin-bottom: 1.5rem;
+    max-width: 90%;
+}
+
+.benefit-list {
+    list-style: none;
+}
+
+.benefit-item {
+    margin-bottom: 2rem;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.benefit-item::before {
+    content: ".";
+    position: absolute;
+    left: 0;
+    color: #000;
+    font-size: medium;
+}
+
+.benefit-text {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* Floating review cards styles */
+.floating-review {
+    position: absolute;
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+    border: 1px solid rgba(255,255,255,0.3);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    width: 220px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 1;
+    backdrop-filter: blur(5px);
+}
+
+.floating-review:hover {
+    transform: scale(1.05) !important;
+    z-index: 10;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Different color classes for cards */
+.card-color-1 { background-color: rgba(255, 163, 224, 0.9); } /* Light blue */
+.card-color-2 { background-color: rgba(255, 237, 237, 0.9); } /* Light pink */
+.card-color-3 { background-color: rgba(237, 255, 245, 0.9); } /* Light mint */
+.card-color-4 { background-color: rgba(255, 248, 225, 0.9); } /* Light yellow */
+.card-color-5 { background-color: rgba(240, 235, 255, 0.9); } /* Light lavender */
+.card-color-6 { background-color: rgba(255, 241, 235, 0.9); } /* Light peach */
+
+.floating-review .review-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.floating-review .profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid rgba(255,255,255,0.5);
+    margin-right: 1rem;
+}
+
+.floating-review .reviewer-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.floating-review .reviewer-name {
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: #000;
+    margin-bottom: 0.2rem;
+    font-family: 'DM Serif Display', serif;
+}
+
+.floating-review .reviewer-title {
+    font-size: 0.7rem;
+    color: #555;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+}
+
+.floating-review .review-content {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #444;
+    margin-bottom: 0.8rem;
+    font-style: italic;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.floating-review .review-rating {
+    display: flex;
+    margin-bottom: 0.5rem;
+}
+
+.floating-review .star {
+    color: #000;
+    font-size: 0.8rem;
+    margin-right: 2px;
+}
+
+.floating-review .review-date {
+    font-size: 0.7rem;
+    color: #666;
+    font-style: normal;
+}
+
+@media (max-width: 768px) {
+    .client-reviews-container {
+        padding: 1.5rem;
+        flex-direction: column;
+        gap: 2rem;
+    }
+    
+    .right-column {
+        padding-left: 0;
+        padding-top: 2rem;
+        border-left: none;
+        border-top: 1px solid #eee;
+    }
+
+    .main-title {
+        max-width: 100%;
+        font-size: 2.2rem;
+    }
+
+    .description {
+        max-width: 100%;
+    }
+
+    .left-column {
+        min-height: 400px;
+    }
+
+    .floating-review {
+        width: 180px;
+        padding: 1rem;
+    }
+
+    .floating-review .review-content {
+        -webkit-line-clamp: 4;
+    }
+}

@@ -1,0 +1,137 @@
+.rosora-page-wrapper {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+  background-color: #fff;
+  color: #000;
+  line-height: 1.6;
+  overflow-x: hidden;
+  height: auto;
+  width: 100%;
+}
+
+.rosora-contact-container {
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.rosora-main-heading {
+  font-size: 3.5rem;
+  margin-bottom: 30px;
+  color: #000;
+  font-weight: 300;
+  animation: fadeInDown 1s ease-out;
+}
+
+.rosora-quote-text {
+  font-size: 1.5rem;
+  font-style: italic;
+  margin: 40px 0;
+  color: #333;
+  animation: fadeIn 1.5s ease-out;
+  line-height: 1.6;
+  position: relative;
+}
+
+.rosora-quote-text::before,
+.rosora-quote-text::after {
+  content: '"';
+  color: #666;
+}
+
+.rosora-about-description {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  color: #2f2f2f;
+  animation: fadeInUp 1.5s ease-out;
+  line-height: 1.8;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .rosora-main-heading {
+    font-size: 2.5rem;
+  }
+
+  .rosora-quote-text {
+    font-size: 1.2rem;
+    margin: 30px 0;
+  }
+
+  .rosora-about-description {
+    font-size: 1rem;
+  }
+}
+
+.about_but_pink{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 5%;
+}
+.rosora-pink-button {
+    padding: 1.3em 3em;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    font-weight: 500;
+    color: white;
+    background-color: #E60965;
+    border: none;
+    border-radius: 45px;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease 0s;
+    cursor: pointer;
+    outline: none;
+    font-family: inherit; /* Ensures font consistency */
+  }
+
+  .rosora-pink-button:hover {
+    background-color: #F94892;
+    box-shadow: 0px 15px 20px rgba(230, 9, 101, 0.4);
+    color: #fff;
+    transform: translateY(-7px);
+  }
+
+  .rosora-pink-button:active {
+    transform: translateY(-1px);
+  }
+
+  .rosora-pink-button:focus {
+    outline: 2px solid rgba(230, 9, 101, 0.3);
+  }

@@ -1,0 +1,344 @@
+.wellness-reset {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wellness-body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.wellness-container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.wellness-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 10%;
+}
+
+.wellness-brand {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #666;
+    margin-bottom: 30px;
+    margin-left: 5%;
+}
+
+.wellness-main-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 4rem;
+    color: #2c2c2c;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    max-width: 600px;
+    margin-left: 5%;
+}
+
+.wellness-subtitle {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 400px;
+    margin-bottom: 40px;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.wellness-header-buttons {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-left: 5%;
+}
+
+/* Button Styles */
+.wellness-btn {
+    outline: none;
+    cursor: pointer;
+    border: none;
+    padding: 0.9rem 2rem;
+    margin: 0;
+    font-family: inherit;
+    font-size: inherit;
+    position: relative;
+    display: inline-block;
+    letter-spacing: 0.05rem;
+    font-size: 17px;
+    border-radius: 500px;
+    overflow: hidden;
+    text-decoration: none;
+}
+
+.wellness-btn span {
+    position: relative;
+    z-index: 10;
+    transition: color 0.4s;
+}
+
+.wellness-btn:hover span {
+    color: rgb(255, 255, 255);
+}
+
+.wellness-btn::before,
+.wellness-btn::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.wellness-btn::before {
+    content: "";
+    background: #000;
+    width: 120%;
+    left: -10%;
+    transform: skew(30deg);
+    transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+}
+
+.wellness-btn:hover::before {
+    transform: translate3d(100%, 0, 0);
+}
+
+.wellness-btn-primary {
+    background: #F94892;
+    color: ghostwhite;
+}
+
+.wellness-btn-secondary {
+    background: #F94892;
+    color: ghostwhite;
+}
+
+.wellness-social-icons {
+    display: flex;
+    gap: 10px;
+    margin-left: 20px;
+}
+
+.wellness-social-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.wellness-social-icon:hover {
+    background-color: #d1d5db;
+    transform: scale(1.1);
+}
+
+/* Marquee Container */
+.wellness-marquee-container {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    height: 350px;
+    margin-top: 40px;
+}
+
+/* Marquee Track */
+.wellness-marquee {
+    display: flex;
+    height: 100%;
+    animation: wellness-scroll 20s linear infinite;
+    will-change: transform;
+    position: absolute;
+    left: 0;
+}
+
+/* Reverse Marquee Track */
+.wellness-marquee-reverse {
+    animation: wellness-scroll-reverse 20s linear infinite;
+}
+
+.wellness-marquee:hover,
+.wellness-marquee-reverse:hover {
+    animation-play-state: paused;
+}
+
+/* Marquee Items */
+.wellness-marquee-item {
+    flex: 0 0 350px;
+    height: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    margin-right: 10px;
+    backface-visibility: hidden;
+}
+
+.wellness-marquee-item:hover {
+    transform: scale(1.05);
+}
+
+/* Item Backgrounds */
+.wellness-item-1 {
+background-image: url("https://i.postimg.cc/s238mrgK/Sweet-Personalized-Gift-Box.jpg");    background-size: cover;
+    background-position: center;
+}
+
+.wellness-item-2 {
+background-image: url("https://i.postimg.cc/6QfRfV4D/Spring-Elegance-The-Perfect-Gift-Set.jpg");    background-size: cover;
+    background-position: center;
+}
+
+.wellness-item-3 {
+background-image: url("https://i.postimg.cc/G38JT5xf/Bouquet-Explorer-dark-red-roses.jpg");    background-size: cover;
+    background-position: center;
+}
+
+.wellness-item-4 {
+background-image: url("https://i.postimg.cc/8cJj9Lsk/download-12.jpg");    background-size: cover;
+    background-position: center;
+}
+
+.wellness-item-5 {
+background-image: url("https://i.postimg.cc/xjhkHpFX/Caixa-presente.jpg");    background-size: cover;
+    background-position: center;
+}
+
+.wellness-item-6 {
+background-image: url("https://i.postimg.cc/654vmxGV/download-14.jpg");    background-size: cover;
+    background-position: center;
+}
+
+.wellness-item-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, transparent, rgba(0,0,0,0.3));
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+/* Animation Keyframes */
+@keyframes wellness-scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(-360px * 4));
+    }
+}
+
+@keyframes wellness-scroll-reverse {
+    0% {
+        transform: translateX(calc(-360px * 4));
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+    .wellness-container {
+        padding: 50px 20px;
+    }
+    
+    .wellness-main-title {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .wellness-container {
+        padding: 40px 15px;
+    }
+
+    .wellness-header {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .wellness-main-title {
+        font-size: 2.5rem;
+        max-width: 100%;
+    }
+
+    .wellness-subtitle {
+        max-width: 100%;
+    }
+
+    .wellness-header-buttons {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .wellness-social-icons {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .wellness-marquee-container {
+        height: 300px;
+    }
+
+    .wellness-marquee-item {
+        flex: 0 0 300px;
+    }
+
+    @keyframes wellness-scroll {
+        100% {
+            transform: translateX(calc(-310px * 4));
+        }
+    }
+    @keyframes wellness-scroll-reverse {
+        0% {
+            transform: translateX(calc(-310px * 4));
+        }
+        100% {
+            transform: translateX(0);
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .wellness-main-title {
+        font-size: 2rem;
+    }
+
+    .wellness-marquee-container {
+        height: 250px;
+    }
+
+    .wellness-marquee-item {
+        flex: 0 0 250px;
+    }
+
+    @keyframes wellness-scroll {
+        100% {
+            transform: translateX(calc(-260px * 4));
+        }
+    }
+    @keyframes wellness-scroll-reverse {
+        0% {
+            transform: translateX(calc(-260px * 4));
+        }
+        100% {
+            transform: translateX(0);
+        }
+    }
+}

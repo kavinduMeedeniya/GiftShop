@@ -1,0 +1,224 @@
+.cont_newPage * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cont_newPage {
+    font-family: 'Source Sans Pro', sans-serif;
+    background-color: #f5f3f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* Contact Section */
+.cont_newContactSection {
+    padding: 80px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cont_newContactTitle {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 48px;
+    font-weight: 300;
+    text-align: center;
+    margin-bottom: 60px;
+    color: #333;
+    margin-top: 8%;
+}
+
+.cont_newContactContent {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.cont_newContactForm {
+    background: white;
+    padding: 40px;
+    border-radius: 2px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.cont_newFormGroup {
+    margin-bottom: 25px;
+}
+
+.cont_newFormInput,
+.cont_newFormTextarea {
+    width: 100%;
+    padding: 15px 0;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    background: transparent;
+    font-family: 'Source Sans Pro', sans-serif;
+    font-size: 16px;
+    color: #333;
+    transition: border-color 0.3s ease;
+}
+
+.cont_newFormInput:focus,
+.cont_newFormTextarea:focus {
+    outline: none;
+    border-bottom-color: #8B4513;
+}
+
+.cont_newFormTextarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.cont_newFormInput::placeholder,
+.cont_newFormTextarea::placeholder {
+    color: #999;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cont_newSubmitBtn {
+    width: 100%;
+    padding: 15px;
+    background: #333;
+    color: white;
+    border: none;
+    font-family: 'Source Sans Pro', sans-serif;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cont_newSubmitBtn:hover:not(:disabled) {
+    background: #E60965;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(239, 50, 151, 0.3);
+}
+
+.cont_newSubmitBtn:disabled {
+    opacity: 0.8;
+    cursor: not-allowed;
+}
+
+.cont_newSubmitBtn.cont_newSuccess {
+    background: #4CAF50;
+}
+
+.cont_newContactInfo {
+    padding: 20px;
+}
+
+.cont_newConnectTitle {
+    font-family: 'Source Sans Pro', sans-serif;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.cont_newInfoText {
+    margin-bottom: 20px;
+    color: #666;
+    line-height: 1.8;
+}
+
+.cont_newContactEmail {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid #eee;
+}
+
+.cont_newEmailLink {
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Gallery Section */
+.cont_newGallerySection {
+    padding: 60px 40px;
+    background: white;
+}
+
+.cont_newGalleryGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.cont_newGalleryItem {
+    aspect-ratio: 1;
+    overflow: hidden;
+    position: relative;
+}
+
+.cont_newGalleryImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.cont_newGalleryItem:hover .cont_newGalleryImg {
+    transform: scale(1.1);
+}
+
+.cont_newGalleryItem::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(139, 69, 19, 0);
+    transition: background 0.3s ease;
+}
+
+.cont_newGalleryItem:hover::after {
+    background: rgba(139, 69, 19, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    
+    .cont_newContactContent {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .cont_newContactTitle {
+    margin-top: 20%;
+}
+    
+    .cont_newContactSection {
+        padding: 40px 20px;
+    }
+    
+    .cont_newContactTitle {
+        font-size: 36px;
+    }
+    
+    .cont_newGalleryGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Scroll animations */
+.cont_newFadeIn {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.cont_newFadeIn.cont_newVisible {
+    opacity: 1;
+    transform: translateY(0);
+}

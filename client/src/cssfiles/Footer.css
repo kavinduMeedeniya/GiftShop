@@ -1,0 +1,302 @@
+/* Font imports */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Karla:wght@300;400;500;600;700&display=swap');
+
+/* Theme variables */
+:root {
+  --giftshop-black: #000000;
+  --giftshop-white: #ffffff;
+  --giftshop-gray: #888888;
+  --giftshop-light-gray: #f5f5f5;
+  --giftshop-heading-font: 'DM Serif Display', serif;
+  --giftshop-body-font: 'Karla', sans-serif;
+  --giftshop-transition: all 0.25s ease;
+}
+
+/* Base styles */
+.giftshop-footer {
+  background-color: var(--giftshop-black);
+  color: var(--giftshop-white);
+  padding: 4rem 0 2rem;
+  font-family: var(--giftshop-body-font);
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.giftshop-footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 3rem;
+  align-items: flex-start;
+}
+
+/* Brand section */
+.giftshop-footer-brand {
+  margin-bottom: 2rem;
+  grid-column: 1 / -1;
+}
+
+.giftshop-footer-brand h2 {
+  font-family: var(--giftshop-heading-font);
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: var(--giftshop-white);
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.5px;
+  position: relative;
+  display: inline-block;
+}
+
+
+
+.giftshop-footer-brand p {
+  color: var(--giftshop-gray);
+  line-height: 1.7;
+  font-size: 0.95rem;
+  max-width: 100%;
+  margin-bottom: 2rem;
+}
+
+/* Newsletter */
+.giftshop-newsletter {
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.giftshop-newsletter-title {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  color: var(--giftshop-white);
+  font-weight: 600;
+}
+
+.giftshop-newsletter-form {
+  display: flex;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.giftshop-newsletter-input {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  border: 1px solid rgba(255,255,255,0.2);
+  background-color: rgba(255,255,255,0.05);
+  color: var(--giftshop-white);
+  font-family: var(--giftshop-body-font);
+  font-size: 0.9rem;
+  border-radius: 2px;
+  transition: var(--giftshop-transition);
+  width: 100%;
+}
+
+.giftshop-newsletter-input:focus {
+  outline: none;
+  border-color: var(--giftshop-white);
+}
+
+.giftshop-newsletter-button {
+  padding: 0 1.5rem;
+  background-color: var(--giftshop-white);
+  color: var(--giftshop-black);
+  border: none;
+  font-family: var(--giftshop-body-font);
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: var(--giftshop-transition);
+  white-space: nowrap;
+}
+
+.giftshop-newsletter-button:hover {
+  opacity: 0.9;
+}
+
+/* Social section */
+.giftshop-social-section {
+  margin-top: 2rem;
+  width: 100%;
+}
+
+.giftshop-social-title {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  color: var(--giftshop-white);
+  font-weight: 600;
+}
+
+.giftshop-social-icons {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.giftshop-social-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgba(255,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--giftshop-transition);
+}
+
+.giftshop-social-icon:hover {
+  background-color: rgba(255,255,255,0.2);
+  transform: translateY(-2px);
+}
+
+.giftshop-social-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.giftshop-social-icon path {
+  fill: var(--giftshop-white);
+}
+
+/* Footer columns */
+.giftshop-footer-column {
+  margin-bottom: 1.5rem;
+  width: 100%;
+}
+
+.giftshop-footer-column h3 {
+  font-family: var(--giftshop-heading-font);
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  color: var(--giftshop-white);
+  letter-spacing: 0.5px;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+
+
+/* Links */
+.giftshop-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.giftshop-footer-links li {
+  margin-bottom: 0.8rem;
+}
+
+.giftshop-footer-links a {
+  color: var(--giftshop-gray);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: var(--giftshop-transition);
+}
+
+.giftshop-footer-links a:hover {
+  color: var(--giftshop-white);
+}
+
+/* Contact info */
+.giftshop-contact-info {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.giftshop-contact-info li {
+  margin-bottom: 1rem;
+  color: var(--giftshop-gray);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  display: flex;
+  align-items: flex-start;
+}
+
+.giftshop-contact-info i {
+  color: var(--giftshop-white);
+  font-size: 1rem;
+  margin-top: 0.1rem;
+}
+
+.giftshop-contact-info a {
+  color: var(--giftshop-gray);
+  text-decoration: none;
+  transition: var(--giftshop-transition);
+}
+
+.giftshop-contact-info a:hover {
+  color: var(--giftshop-white);
+}
+
+/* Footer bottom */
+.giftshop-footer-bottom {
+  text-align: center;
+  padding-top: 3rem;
+  margin-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  color: var(--giftshop-gray);
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+  width: 100%;
+}
+
+.giftshop-footer-bottom-links {
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.giftshop-footer-bottom-links a {
+  color: var(--giftshop-white);
+  text-decoration: none;
+  transition: var(--giftshop-transition);
+  font-size: 0.8rem;
+}
+
+.giftshop-footer-bottom-links a:hover {
+  opacity: 0.8;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .giftshop-footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+  
+  .giftshop-footer-brand {
+    grid-column: 1 / -1;
+  }
+  
+  .giftshop-newsletter-form {
+    flex-direction: row;
+  }
+}
+
+@media (max-width: 480px) {
+  .giftshop-footer-container {
+    grid-template-columns: 1fr;
+    padding: 0 1.5rem;
+    gap: 2rem;
+  }
+  
+  .giftshop-newsletter-form {
+    flex-direction: column;
+  }
+  
+  .giftshop-footer-bottom-links {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .giftshop-footer-column {
+    margin-bottom: 0;
+  }
+}

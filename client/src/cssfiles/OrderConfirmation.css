@@ -1,0 +1,132 @@
+/* Base Styles */
+.confirmation-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f9f9f9;
+  padding: 2rem;
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+.confirmation-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 3rem;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  margin-top: 10%;
+}
+
+.confirmation-icon {
+  margin-bottom: 1.5rem;
+}
+
+.confirmation-icon svg {
+  width: 80px;
+  height: 80px;
+}
+
+.confirmation-card h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.confirmation-message {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.confirmation-details {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+/* WhatsApp Section */
+.whatsapp-section {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}
+
+.whatsapp-section p {
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #25D366;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  margin-bottom: 0.5rem;
+}
+
+.whatsapp-btn:hover {
+  background-color: #128C7E;
+}
+
+.whatsapp-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.whatsapp-note {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 1rem;
+}
+
+/* Continue Shopping */
+.continue-shopping {
+  display: inline-block;
+  margin-top: 1.5rem;
+  color: #ff4081;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.continue-shopping:hover {
+  color: #e91e63;
+  text-decoration: underline;
+}
+
+.thank-you-note {
+  margin-top: 2rem;
+  color: #888;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .confirmation-card {
+    padding: 2rem 1.5rem;
+    margin-top: 25%;
+  }
+  
+  .confirmation-card h1 {
+    font-size: 1.7rem;
+  }
+  
+  .confirmation-message,
+  .confirmation-details {
+    font-size: 0.95rem;
+  }
+}
